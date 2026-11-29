@@ -4,6 +4,8 @@ A modern AI-powered chatbot built with **Streamlit** and **Groq API** that provi
 
 ---
 
+Live Demo URl:-https://mirai-internship-jyfp3ockmc4qwgcacj4js3.streamlit.app/
+
 ## ✨ Features
 
 - 💬 AI-powered chatbot using Groq LLM
